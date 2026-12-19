@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "n-number-check"
+version = "0.1.0"
+requires-python = ">=3.9"
+license = "MIT"
+description = "Check one saved U.S. aircraft registration number offline."
+keywords = ["n-number", "aircraft", "registration", "aviation", "identifier", "prefix", "cli"]
+dependencies = []
+
+[project.scripts]
+n-number-check = "n_number_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/n-number-check"
+Issues = "https://github.com/bde-labs/n-number-check/issues"
+
+[tool.setuptools]
+packages = ["n_number_check"]
